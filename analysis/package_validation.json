@@ -1,0 +1,21 @@
+{
+  "baseline_cells": 27,
+  "baseline_stream_count": 525000,
+  "proportion_and_wilson_checks": 162,
+  "population_max_absolute_difference": 1.942890293094024e-16,
+  "crossing_magnitudes": {
+    "human_gain": 0.28986610710904825,
+    "ai_gain": 0.4579343362605602
+  },
+  "revision_suite_files_verified": 8,
+  "revision_summary_rows_verified": 362,
+  "complete_3000_event_trace_files_verified": [
+    "trace_cifar10h_replay_rep0.csv",
+    "trace_heavy_pareto_delay_rep0.csv",
+    "trace_null_rep0.csv",
+    "trace_primary_change_rep0.csv"
+  ],
+  "real_data_paired_archive_present": true,
+  "zero_bound_violations_across_all_tiers": true,
+  "all_checks_passed": true
+}

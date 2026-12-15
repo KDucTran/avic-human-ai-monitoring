@@ -1,0 +1,17 @@
+{
+  "streams_replayed": 81,
+  "metrics_per_stream": 32,
+  "all_match": true,
+  "tolerance_atol": 1e-09,
+  "tolerance_rtol": 1e-10,
+  "largest_absolute_difference": 5.684341886080802e-14,
+  "reference_summary": {
+    "gain_h": 0.1556362095341343,
+    "gain_a": 0.18207184168979407,
+    "reference_gain": 0.1556362095341343,
+    "sd_h": 0.47375665422432045,
+    "sd_a": 0.5056432472254412
+  },
+  "seconds": 28.130325317382812,
+  "execution": "Original scalar functions, JIT disabled, 3 deterministic indices per cell; not full rerun"
+}

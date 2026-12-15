@@ -1,0 +1,11 @@
+cell_id,description,monitor,replications,post_gain_h,post_gain_a,post_loss_ah,early_alarm_rate,post_onset_alarm_rate,median_event_delay
+C5b_ai_strong_upgrade,Strong AI upgrade: team loss improves (0.304->0.214) while human increment falls below c_H,AVIC-Orig,3000,-0.0032509934398822484,0.30442597443714375,0.18159307333769,0.0,0.001,1584.0
+C5b_ai_strong_upgrade,Strong AI upgrade: team loss improves (0.304->0.214) while human increment falls below c_H,EB-SameNull,3000,-0.0032509934398822484,0.30442597443714375,0.18159307333769,0.0,0.521,1241.0
+C5b_ai_strong_upgrade,Strong AI upgrade: team loss improves (0.304->0.214) while human increment falls below c_H,AVIC-Env-VA,3000,-0.0032509934398822484,0.30442597443714375,0.18159307333769,0.0,0.861,922.0
+C5b_ai_strong_upgrade,Strong AI upgrade: team loss improves (0.304->0.214) while human increment falls below c_H,TeamLoss-AV,3000,-0.0032509934398822484,0.30442597443714375,0.18159307333769,0.0,0.0,
+C5b_ai_strong_upgrade,Strong AI upgrade: team loss improves (0.304->0.214) while human increment falls below c_H,CUSUM,3000,-0.0032509934398822484,0.30442597443714375,0.18159307333769,0.006333333333333333,0.9936666666666667,541.0
+C7b_case_difficulty_shift,Hard-case covariate shift: team loss worsens (0.304->0.351) while bilateral gains stay > c_j,AVIC-Orig,3000,0.15927771347307945,0.1856803390219893,0.33926367879787517,0.0,0.0,
+C7b_case_difficulty_shift,Hard-case covariate shift: team loss worsens (0.304->0.351) while bilateral gains stay > c_j,EB-SameNull,3000,0.15927771347307945,0.1856803390219893,0.33926367879787517,0.0,0.0,
+C7b_case_difficulty_shift,Hard-case covariate shift: team loss worsens (0.304->0.351) while bilateral gains stay > c_j,AVIC-Env-VA,3000,0.15927771347307945,0.1856803390219893,0.33926367879787517,0.0,0.0,
+C7b_case_difficulty_shift,Hard-case covariate shift: team loss worsens (0.304->0.351) while bilateral gains stay > c_j,TeamLoss-AV,3000,0.15927771347307945,0.1856803390219893,0.33926367879787517,0.0,0.0006666666666666666,819.0
+C7b_case_difficulty_shift,Hard-case covariate shift: team loss worsens (0.304->0.351) while bilateral gains stay > c_j,CUSUM,3000,0.15927771347307945,0.1856803390219893,0.33926367879787517,0.005666666666666667,0.042333333333333334,815.0

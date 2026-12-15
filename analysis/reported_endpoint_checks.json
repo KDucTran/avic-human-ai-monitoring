@@ -1,0 +1,534 @@
+[
+  {
+    "run_id": "primary_null",
+    "metric": "avic_false_alarm_count",
+    "reported": 0,
+    "regenerated": 0.0,
+    "match": true
+  },
+  {
+    "run_id": "primary_null",
+    "metric": "cusum_false_alarm_count",
+    "reported": 10194,
+    "regenerated": 10194.0,
+    "match": true
+  },
+  {
+    "run_id": "primary_null",
+    "metric": "naive_false_alarm_count",
+    "reported": 200000,
+    "regenerated": 200000.0,
+    "match": true
+  },
+  {
+    "run_id": "primary_complementarity",
+    "metric": "avic_detection_rate",
+    "reported": 0.712105,
+    "regenerated": 0.712105,
+    "match": true
+  },
+  {
+    "run_id": "primary_complementarity",
+    "metric": "avic_false_alarm_rate",
+    "reported": 0,
+    "regenerated": 0.0,
+    "match": true
+  },
+  {
+    "run_id": "primary_complementarity",
+    "metric": "avic_median_event_delay",
+    "reported": 1429,
+    "regenerated": 1429.0,
+    "match": true
+  },
+  {
+    "run_id": "primary_complementarity",
+    "metric": "avic_median_wall_clock_delay",
+    "reported": 1442,
+    "regenerated": 1442.0,
+    "match": true
+  },
+  {
+    "run_id": "primary_complementarity",
+    "metric": "avic_restricted_mean_event_delay",
+    "reported": 1467.4,
+    "regenerated": 1467.40278,
+    "match": true
+  },
+  {
+    "run_id": "primary_complementarity",
+    "metric": "cusum_detection_rate",
+    "reported": 0.994265,
+    "regenerated": 0.994265,
+    "match": true
+  },
+  {
+    "run_id": "primary_complementarity",
+    "metric": "cusum_false_alarm_rate",
+    "reported": 0.005735,
+    "regenerated": 0.005735,
+    "match": true
+  },
+  {
+    "run_id": "primary_complementarity",
+    "metric": "cusum_median_event_delay",
+    "reported": 359,
+    "regenerated": 359.0,
+    "match": true
+  },
+  {
+    "run_id": "primary_complementarity",
+    "metric": "cusum_median_wall_clock_delay",
+    "reported": 372,
+    "regenerated": 372.0,
+    "match": true
+  },
+  {
+    "run_id": "primary_complementarity",
+    "metric": "cusum_restricted_mean_event_delay",
+    "reported": 369.54,
+    "regenerated": 369.54392,
+    "match": true
+  },
+  {
+    "run_id": "primary_complementarity",
+    "metric": "naive_detection_rate",
+    "reported": 0.00163,
+    "regenerated": 0.00163,
+    "match": true
+  },
+  {
+    "run_id": "primary_complementarity",
+    "metric": "naive_false_alarm_rate",
+    "reported": 0.99837,
+    "regenerated": 0.99837,
+    "match": true
+  },
+  {
+    "run_id": "primary_complementarity",
+    "metric": "naive_median_event_delay",
+    "reported": 91.5,
+    "regenerated": 91.5,
+    "match": true
+  },
+  {
+    "run_id": "primary_complementarity",
+    "metric": "naive_median_wall_clock_delay",
+    "reported": 106.5,
+    "regenerated": 106.5,
+    "match": true
+  },
+  {
+    "run_id": "primary_complementarity",
+    "metric": "naive_restricted_mean_event_delay",
+    "reported": 1597.55,
+    "regenerated": 1597.548285,
+    "match": true
+  },
+  {
+    "run_id": "drift_d0p25_t250",
+    "metric": "avic_detection_count",
+    "reported": 0,
+    "regenerated": 0.0,
+    "match": true
+  },
+  {
+    "run_id": "drift_d0p25_t250",
+    "metric": "cusum_detection_rate",
+    "reported": 0.4496,
+    "regenerated": 0.4496,
+    "match": true
+  },
+  {
+    "run_id": "drift_d0p25_t500",
+    "metric": "avic_detection_count",
+    "reported": 0,
+    "regenerated": 0.0,
+    "match": true
+  },
+  {
+    "run_id": "drift_d0p25_t500",
+    "metric": "cusum_detection_rate",
+    "reported": 0.392,
+    "regenerated": 0.392,
+    "match": true
+  },
+  {
+    "run_id": "drift_d0p25_t1000",
+    "metric": "avic_detection_count",
+    "reported": 0,
+    "regenerated": 0.0,
+    "match": true
+  },
+  {
+    "run_id": "drift_d0p25_t1000",
+    "metric": "cusum_detection_rate",
+    "reported": 0.2868,
+    "regenerated": 0.2868,
+    "match": true
+  },
+  {
+    "run_id": "drift_d0p5_t250",
+    "metric": "avic_detection_count",
+    "reported": 0,
+    "regenerated": 0.0,
+    "match": true
+  },
+  {
+    "run_id": "drift_d0p5_t250",
+    "metric": "cusum_detection_rate",
+    "reported": 0.9756,
+    "regenerated": 0.9756,
+    "match": true
+  },
+  {
+    "run_id": "drift_d0p5_t500",
+    "metric": "avic_detection_count",
+    "reported": 0,
+    "regenerated": 0.0,
+    "match": true
+  },
+  {
+    "run_id": "drift_d0p5_t500",
+    "metric": "cusum_detection_rate",
+    "reported": 0.9520000000000001,
+    "regenerated": 0.952,
+    "match": true
+  },
+  {
+    "run_id": "drift_d0p5_t1000",
+    "metric": "avic_detection_count",
+    "reported": 0,
+    "regenerated": 0.0,
+    "match": true
+  },
+  {
+    "run_id": "drift_d0p5_t1000",
+    "metric": "cusum_detection_rate",
+    "reported": 0.8376,
+    "regenerated": 0.8376,
+    "match": true
+  },
+  {
+    "run_id": "drift_d0p75_t250",
+    "metric": "avic_detection_count",
+    "reported": 13,
+    "regenerated": 13.0,
+    "match": true
+  },
+  {
+    "run_id": "drift_d0p75_t250",
+    "metric": "cusum_detection_rate",
+    "reported": 0.9952,
+    "regenerated": 0.9952,
+    "match": true
+  },
+  {
+    "run_id": "drift_d0p75_t500",
+    "metric": "avic_detection_count",
+    "reported": 3,
+    "regenerated": 3.0,
+    "match": true
+  },
+  {
+    "run_id": "drift_d0p75_t500",
+    "metric": "cusum_detection_rate",
+    "reported": 0.9928,
+    "regenerated": 0.9928,
+    "match": true
+  },
+  {
+    "run_id": "drift_d0p75_t1000",
+    "metric": "avic_detection_count",
+    "reported": 0,
+    "regenerated": 0.0,
+    "match": true
+  },
+  {
+    "run_id": "drift_d0p75_t1000",
+    "metric": "cusum_detection_rate",
+    "reported": 0.9942,
+    "regenerated": 0.9942,
+    "match": true
+  },
+  {
+    "run_id": "query_q0p1_delay0",
+    "metric": "avic_detection_rate",
+    "reported": 0.0,
+    "regenerated": 0.0,
+    "match": true
+  },
+  {
+    "run_id": "query_q0p1_delay7",
+    "metric": "avic_detection_rate",
+    "reported": 0.0,
+    "regenerated": 0.0,
+    "match": true
+  },
+  {
+    "run_id": "query_q0p1_delay20",
+    "metric": "avic_detection_rate",
+    "reported": 0.0,
+    "regenerated": 0.0,
+    "match": true
+  },
+  {
+    "run_id": "query_q0p1_delay40",
+    "metric": "avic_detection_rate",
+    "reported": 0.0,
+    "regenerated": 0.0,
+    "match": true
+  },
+  {
+    "run_id": "query_q0p25_delay0",
+    "metric": "avic_detection_rate",
+    "reported": 0.7073999999999999,
+    "regenerated": 0.7074,
+    "match": true
+  },
+  {
+    "run_id": "query_q0p25_delay0",
+    "metric": "avic_median_event_delay",
+    "reported": 1429,
+    "regenerated": 1429.0,
+    "match": true
+  },
+  {
+    "run_id": "query_q0p25_delay0",
+    "metric": "avic_median_wall_clock_delay",
+    "reported": 1429,
+    "regenerated": 1429.0,
+    "match": true
+  },
+  {
+    "run_id": "query_q0p25_delay7",
+    "metric": "avic_detection_rate",
+    "reported": 0.716,
+    "regenerated": 0.716,
+    "match": true
+  },
+  {
+    "run_id": "query_q0p25_delay7",
+    "metric": "avic_median_event_delay",
+    "reported": 1425,
+    "regenerated": 1425.0,
+    "match": true
+  },
+  {
+    "run_id": "query_q0p25_delay7",
+    "metric": "avic_median_wall_clock_delay",
+    "reported": 1438,
+    "regenerated": 1438.0,
+    "match": true
+  },
+  {
+    "run_id": "query_q0p25_delay20",
+    "metric": "avic_detection_rate",
+    "reported": 0.7154,
+    "regenerated": 0.7154,
+    "match": true
+  },
+  {
+    "run_id": "query_q0p25_delay20",
+    "metric": "avic_median_event_delay",
+    "reported": 1435,
+    "regenerated": 1435.0,
+    "match": true
+  },
+  {
+    "run_id": "query_q0p25_delay20",
+    "metric": "avic_median_wall_clock_delay",
+    "reported": 1489,
+    "regenerated": 1489.0,
+    "match": true
+  },
+  {
+    "run_id": "query_q0p25_delay40",
+    "metric": "avic_detection_rate",
+    "reported": 0.7101999999999999,
+    "regenerated": 0.7102,
+    "match": true
+  },
+  {
+    "run_id": "query_q0p25_delay40",
+    "metric": "avic_median_event_delay",
+    "reported": 1429,
+    "regenerated": 1429.0,
+    "match": true
+  },
+  {
+    "run_id": "query_q0p25_delay40",
+    "metric": "avic_median_wall_clock_delay",
+    "reported": 1568,
+    "regenerated": 1568.0,
+    "match": true
+  },
+  {
+    "run_id": "query_q0p4_delay0",
+    "metric": "avic_detection_rate",
+    "reported": 0.9995999999999999,
+    "regenerated": 0.9996,
+    "match": true
+  },
+  {
+    "run_id": "query_q0p4_delay0",
+    "metric": "avic_median_event_delay",
+    "reported": 995,
+    "regenerated": 995.0,
+    "match": true
+  },
+  {
+    "run_id": "query_q0p4_delay0",
+    "metric": "avic_median_wall_clock_delay",
+    "reported": 995,
+    "regenerated": 995.0,
+    "match": true
+  },
+  {
+    "run_id": "query_q0p4_delay7",
+    "metric": "avic_detection_rate",
+    "reported": 0.9995999999999999,
+    "regenerated": 0.9996,
+    "match": true
+  },
+  {
+    "run_id": "query_q0p4_delay7",
+    "metric": "avic_median_event_delay",
+    "reported": 993,
+    "regenerated": 993.0,
+    "match": true
+  },
+  {
+    "run_id": "query_q0p4_delay7",
+    "metric": "avic_median_wall_clock_delay",
+    "reported": 1007,
+    "regenerated": 1007.0,
+    "match": true
+  },
+  {
+    "run_id": "query_q0p4_delay20",
+    "metric": "avic_detection_rate",
+    "reported": 1.0,
+    "regenerated": 1.0,
+    "match": true
+  },
+  {
+    "run_id": "query_q0p4_delay20",
+    "metric": "avic_median_event_delay",
+    "reported": 989,
+    "regenerated": 989.0,
+    "match": true
+  },
+  {
+    "run_id": "query_q0p4_delay20",
+    "metric": "avic_median_wall_clock_delay",
+    "reported": 1049,
+    "regenerated": 1049.0,
+    "match": true
+  },
+  {
+    "run_id": "query_q0p4_delay40",
+    "metric": "avic_detection_rate",
+    "reported": 0.9995999999999999,
+    "regenerated": 0.9996,
+    "match": true
+  },
+  {
+    "run_id": "query_q0p4_delay40",
+    "metric": "avic_median_event_delay",
+    "reported": 990,
+    "regenerated": 990.0,
+    "match": true
+  },
+  {
+    "run_id": "query_q0p4_delay40",
+    "metric": "avic_median_wall_clock_delay",
+    "reported": 1136,
+    "regenerated": 1136.0,
+    "match": true
+  },
+  {
+    "run_id": "query_q0p6_delay0",
+    "metric": "avic_detection_rate",
+    "reported": 1.0,
+    "regenerated": 1.0,
+    "match": true
+  },
+  {
+    "run_id": "query_q0p6_delay0",
+    "metric": "avic_median_event_delay",
+    "reported": 697,
+    "regenerated": 697.0,
+    "match": true
+  },
+  {
+    "run_id": "query_q0p6_delay0",
+    "metric": "avic_median_wall_clock_delay",
+    "reported": 697,
+    "regenerated": 697.0,
+    "match": true
+  },
+  {
+    "run_id": "query_q0p6_delay7",
+    "metric": "avic_detection_rate",
+    "reported": 1.0,
+    "regenerated": 1.0,
+    "match": true
+  },
+  {
+    "run_id": "query_q0p6_delay7",
+    "metric": "avic_median_event_delay",
+    "reported": 700,
+    "regenerated": 700.0,
+    "match": true
+  },
+  {
+    "run_id": "query_q0p6_delay7",
+    "metric": "avic_median_wall_clock_delay",
+    "reported": 715,
+    "regenerated": 715.0,
+    "match": true
+  },
+  {
+    "run_id": "query_q0p6_delay20",
+    "metric": "avic_detection_rate",
+    "reported": 1.0,
+    "regenerated": 1.0,
+    "match": true
+  },
+  {
+    "run_id": "query_q0p6_delay20",
+    "metric": "avic_median_event_delay",
+    "reported": 699,
+    "regenerated": 699.0,
+    "match": true
+  },
+  {
+    "run_id": "query_q0p6_delay20",
+    "metric": "avic_median_wall_clock_delay",
+    "reported": 763,
+    "regenerated": 763.0,
+    "match": true
+  },
+  {
+    "run_id": "query_q0p6_delay40",
+    "metric": "avic_detection_rate",
+    "reported": 1.0,
+    "regenerated": 1.0,
+    "match": true
+  },
+  {
+    "run_id": "query_q0p6_delay40",
+    "metric": "avic_median_event_delay",
+    "reported": 700,
+    "regenerated": 700.0,
+    "match": true
+  },
+  {
+    "run_id": "query_q0p6_delay40",
+    "metric": "avic_median_wall_clock_delay",
+    "reported": 853,
+    "regenerated": 853.0,
+    "match": true
+  }
+]

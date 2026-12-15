@@ -1,0 +1,26 @@
+{
+  "main_manuscript_pages": 35,
+  "clean_red_extracted_text_identical": true,
+  "main_author_metadata_empty": true,
+  "author_identifiers_absent_from_main_text": true,
+  "unresolved_citations_or_references": false,
+  "overfull_boxes": false,
+  "letter_pages": 4,
+  "body_font_setting": "11pt",
+  "numbered_sections": 6,
+  "subsections": 0,
+  "highlights_word_counts": [
+    15,
+    15,
+    15,
+    15,
+    15
+  ],
+  "highlights_character_counts": [
+    83,
+    81,
+    79,
+    85,
+    85
+  ]
+}

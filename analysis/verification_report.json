@@ -1,0 +1,200 @@
+{
+  "total_replicates": 525000,
+  "cells": 27,
+  "summary_mismatches": [],
+  "checks": [
+    {
+      "run_id": "primary_null",
+      "rows": 200000,
+      "replicate_ids_complete": true,
+      "endpoint_consistency": true
+    },
+    {
+      "run_id": "primary_complementarity",
+      "rows": 200000,
+      "replicate_ids_complete": true,
+      "endpoint_consistency": true
+    },
+    {
+      "run_id": "drift_d0p25_t250",
+      "rows": 5000,
+      "replicate_ids_complete": true,
+      "endpoint_consistency": true
+    },
+    {
+      "run_id": "drift_d0p25_t500",
+      "rows": 5000,
+      "replicate_ids_complete": true,
+      "endpoint_consistency": true
+    },
+    {
+      "run_id": "drift_d0p25_t1000",
+      "rows": 5000,
+      "replicate_ids_complete": true,
+      "endpoint_consistency": true
+    },
+    {
+      "run_id": "drift_d0p5_t250",
+      "rows": 5000,
+      "replicate_ids_complete": true,
+      "endpoint_consistency": true
+    },
+    {
+      "run_id": "drift_d0p5_t500",
+      "rows": 5000,
+      "replicate_ids_complete": true,
+      "endpoint_consistency": true
+    },
+    {
+      "run_id": "drift_d0p5_t1000",
+      "rows": 5000,
+      "replicate_ids_complete": true,
+      "endpoint_consistency": true
+    },
+    {
+      "run_id": "drift_d0p75_t250",
+      "rows": 5000,
+      "replicate_ids_complete": true,
+      "endpoint_consistency": true
+    },
+    {
+      "run_id": "drift_d0p75_t500",
+      "rows": 5000,
+      "replicate_ids_complete": true,
+      "endpoint_consistency": true
+    },
+    {
+      "run_id": "drift_d0p75_t1000",
+      "rows": 5000,
+      "replicate_ids_complete": true,
+      "endpoint_consistency": true
+    },
+    {
+      "run_id": "query_q0p1_delay0",
+      "rows": 5000,
+      "replicate_ids_complete": true,
+      "endpoint_consistency": true
+    },
+    {
+      "run_id": "query_q0p1_delay7",
+      "rows": 5000,
+      "replicate_ids_complete": true,
+      "endpoint_consistency": true
+    },
+    {
+      "run_id": "query_q0p1_delay20",
+      "rows": 5000,
+      "replicate_ids_complete": true,
+      "endpoint_consistency": true
+    },
+    {
+      "run_id": "query_q0p1_delay40",
+      "rows": 5000,
+      "replicate_ids_complete": true,
+      "endpoint_consistency": true
+    },
+    {
+      "run_id": "query_q0p25_delay0",
+      "rows": 5000,
+      "replicate_ids_complete": true,
+      "endpoint_consistency": true
+    },
+    {
+      "run_id": "query_q0p25_delay7",
+      "rows": 5000,
+      "replicate_ids_complete": true,
+      "endpoint_consistency": true
+    },
+    {
+      "run_id": "query_q0p25_delay20",
+      "rows": 5000,
+      "replicate_ids_complete": true,
+      "endpoint_consistency": true
+    },
+    {
+      "run_id": "query_q0p25_delay40",
+      "rows": 5000,
+      "replicate_ids_complete": true,
+      "endpoint_consistency": true
+    },
+    {
+      "run_id": "query_q0p4_delay0",
+      "rows": 5000,
+      "replicate_ids_complete": true,
+      "endpoint_consistency": true
+    },
+    {
+      "run_id": "query_q0p4_delay7",
+      "rows": 5000,
+      "replicate_ids_complete": true,
+      "endpoint_consistency": true
+    },
+    {
+      "run_id": "query_q0p4_delay20",
+      "rows": 5000,
+      "replicate_ids_complete": true,
+      "endpoint_consistency": true
+    },
+    {
+      "run_id": "query_q0p4_delay40",
+      "rows": 5000,
+      "replicate_ids_complete": true,
+      "endpoint_consistency": true
+    },
+    {
+      "run_id": "query_q0p6_delay0",
+      "rows": 5000,
+      "replicate_ids_complete": true,
+      "endpoint_consistency": true
+    },
+    {
+      "run_id": "query_q0p6_delay7",
+      "rows": 5000,
+      "replicate_ids_complete": true,
+      "endpoint_consistency": true
+    },
+    {
+      "run_id": "query_q0p6_delay20",
+      "rows": 5000,
+      "replicate_ids_complete": true,
+      "endpoint_consistency": true
+    },
+    {
+      "run_id": "query_q0p6_delay40",
+      "rows": 5000,
+      "replicate_ids_complete": true,
+      "endpoint_consistency": true
+    }
+  ],
+  "sha256": {
+    "replicate_metrics_primary_null_200k.csv": "815b543948504774344f39b7a423866899e10c92af0f3619c7269cba00a39ffa",
+    "replicate_metrics_primary_complementarity_200k.csv": "b3a44176898303a0708bb7157ff73eff9769c5b56ee237c3d7fa49415cf8463e",
+    "replicate_metrics_drift_d0p25_t250_5k.csv": "528aee236c7bbf519bde3bf9f643593cde6545cc491fc490a408ee39983972b8",
+    "replicate_metrics_drift_d0p25_t500_5k.csv": "0e9bd6c68c01c5f4884eaf5fe74480215eecd2b79f5b3f8b3e0464defb3c2123",
+    "replicate_metrics_drift_d0p25_t1000_5k.csv": "692082d551bbecfc8f334d108d9662fa5a44e71cd358b9972a9053b3f7cd999d",
+    "replicate_metrics_drift_d0p5_t250_5k.csv": "c232978eb5c9f113bd8254a02b28c6283d44a9e63c0a395237f843c63128dc83",
+    "replicate_metrics_drift_d0p5_t500_5k.csv": "b2bf1ff52a96870c6629e1bd11e6a4ed416a166ae7091e2396c826aa696f0945",
+    "replicate_metrics_drift_d0p5_t1000_5k.csv": "0efad0423a83ee6022b0d838c38808c055734d87f2512cf56a97a49c3be49d48",
+    "replicate_metrics_drift_d0p75_t250_5k.csv": "751c647bfdce7408157c6c73df3204e7ebff6bad195f377fb885c30a014d1b91",
+    "replicate_metrics_drift_d0p75_t500_5k.csv": "db6b9f9833f55ce010e14c575a4ac4cac5e5fad260616037b584ff4ede41e7f9",
+    "replicate_metrics_drift_d0p75_t1000_5k.csv": "b4e233f0672d2ca0b80aedd0622fbea8a104be176bf9f410b96183871c167a9e",
+    "replicate_metrics_query_q0p1_delay0_5k.csv": "368d8e40022065119c8c29a2929673a1c177acf1995470f7a0d6b6b9728b6bfd",
+    "replicate_metrics_query_q0p1_delay7_5k.csv": "4639f2cffef29116be9aa298f6a04ab3aa8ba658ee952f8d2e235c1dce103bb5",
+    "replicate_metrics_query_q0p1_delay20_5k.csv": "d5dd42dfef810e7cb8ede0aa02cab8a65710ce5efedeac79929e93b237ea7c3d",
+    "replicate_metrics_query_q0p1_delay40_5k.csv": "042800deebd5b57314d3b5485362733120950ced3383d7577b4906ba782da249",
+    "replicate_metrics_query_q0p25_delay0_5k.csv": "31c2d91efcec348b755c51c00dcac104f43baa1ba32688934b25925109e20582",
+    "replicate_metrics_query_q0p25_delay7_5k.csv": "d0309bdc47033782d97d8d2e7b3e1f25806fc99cdaffb02092d2a8d932624c16",
+    "replicate_metrics_query_q0p25_delay20_5k.csv": "d22e8fe520ba55f9063cfb71b0a40f77b5e2325584e4294744d3ed06e7709fc2",
+    "replicate_metrics_query_q0p25_delay40_5k.csv": "aeb25a9d9f4abeb54d540255360081ac9e6f8f838237b67d9e18357ac4d75036",
+    "replicate_metrics_query_q0p4_delay0_5k.csv": "d1917ca0a6386edf612d2bc8c7124233ea63b28e2453573923c13b9d7532ee60",
+    "replicate_metrics_query_q0p4_delay7_5k.csv": "8190418c0f41218717df50a4cff2986f998be00d86c72538b50a41c792d81c7e",
+    "replicate_metrics_query_q0p4_delay20_5k.csv": "d59f21c362d858fc4bd3cfa2398d825f5ddb714720f5b68a45b91222dd365042",
+    "replicate_metrics_query_q0p4_delay40_5k.csv": "f570ab1e809199b2c95a0804f15ef763fe84a18f72d883261a7d3dfb8a76c821",
+    "replicate_metrics_query_q0p6_delay0_5k.csv": "4adde0606af99ec3997e06a824f57a53e3f994b89b8f0deac7ee7ff82a3f0421",
+    "replicate_metrics_query_q0p6_delay7_5k.csv": "b0b7a52ab0ba48d6c8ed6c8b4e816c1fea36805e95d7fde231ad7b65542da0c5",
+    "replicate_metrics_query_q0p6_delay20_5k.csv": "daf3d1d4e8b6dc5920d2c66a40c7c2c11c81747df5d00e66923b0b5d2201d648",
+    "replicate_metrics_query_q0p6_delay40_5k.csv": "8e3f0db77fda5a428c8f3b13a76bb6fd4bb0ae62296d6f411c30fcfe30e1fab4"
+  },
+  "ci_method": "two-sided 95% Wilson",
+  "scope": "Independent reaggregation of fully regenerated replicate CSVs. The notebook simulator and seed rule are included; separate checks replay 81 streams in replay_check.py."
+}

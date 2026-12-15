@@ -1,0 +1,12 @@
+{
+  "dataset": "CIFAR-10H (Peterson et al. 2019; Battleday et al. 2020) + ResNet-110 (Kerrigan et al. 2021)",
+  "n_items_total": 10000,
+  "n_human_annotators": 2571,
+  "mean_worker_accuracy": 0.9487436795021393,
+  "q30_worker_accuracy": 0.945,
+  "q70_worker_accuracy": 0.97,
+  "phase1_calibration_items": 2000,
+  "stream_events": 3000,
+  "replications_per_regime": 2000,
+  "elapsed_seconds": 206.51619863510132
+}

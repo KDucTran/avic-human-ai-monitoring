@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software or benchmark suite, please cite our paper."
+title: "When complementarity drifts: Monitoring human-AI forecast value under selective feedback"
+type: software
+repository-code: "https://github.com/KDucTran/avic-human-ai-monitoring"
+url: "https://github.com/KDucTran/avic-human-ai-monitoring"
+authors:
+  - family-names: "Tran"
+    given-names: "Kim Duc"
+    email: "ductk@donga.edu.vn"
+    affiliation: "Dong A University & Univ. Lille, ENSAIT, ULR 2461 - GEMTEX"
+  - family-names: "Tran"
+    given-names: "Kim Phuc"
+    affiliation: "Univ. Lille, ENSAIT, ULR 2461 - GEMTEX"
+license: "MIT"
+keywords:
+  - "human-AI collaboration"
+  - "intelligent decision support"
+  - "concept drift"
+  - "selective feedback"
+  - "delayed outcomes"
+  - "anytime-valid e-processes"

@@ -1,0 +1,10 @@
+{
+  "threshold": 0.12063620953413429,
+  "crossing_magnitudes": {
+    "human_gain": 0.2898661071090492,
+    "ai_gain": 0.45793433626056035
+  },
+  "max_resolution_difference": 7.518496936143038e-11,
+  "grid_points": 20000,
+  "comparison_grid_points": 40000
+}
